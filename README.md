@@ -2,7 +2,7 @@
 Differential gene expression analysis using R on GEO data to identify highly dysregulated genes between case and control samples.
 
 
-**Principle of Microarray**:
+****Principle of Microarray****:
 
 
 DNA Microarray is a common laboratory tool for detecting gene expression or gene mutations in a high throughput manner. These slides are also known as “Gene Chips” or “DNA Chips”. Thousands of probes (a short specific artificially composed nucleic acid sequence) are immobilized on a microscope slides (silicon chips or nylon membrane) with thousands of tiny spots. Each probe represents a gene. The principle of DNA microarrays lies on the hybridization between the complementary nucleic acid strands of probe and target DNA. 
