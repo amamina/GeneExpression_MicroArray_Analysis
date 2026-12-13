@@ -11,7 +11,7 @@ Complementary nucleic acid sequences between the fluorescently labelled sample a
 
 
 <div align="center">
-  <img src="https://github.com/amamina/GeneExpression_MicroArray_Analysis/blob/main/docs/microarray.png" width="400">
+  <img src="https://github.com/amamina/GeneExpression_MicroArray_Analysis/blob/main/docs/microarray.png" width="600">
 </div>
 
 This project reproduces and explores a differential gene expression analysis workflow provided in the Gene Expression Omnibus.
