@@ -18,7 +18,7 @@ Complementary nucleic acid sequences between the fluorescently labelled sample a
 
 
 
-**-------------------------------------------------------------------------------------------------------------------------------------------------**
+-----------------------------------------------------------------------------------------------------------------------------------------------
 This project reproduces and explores a differential gene expression analysis workflow provided in the Gene Expression Omnibus.
 This project involves the analysis of gene expression data retrieved from the NCBI Gene Expression Omnibus (GEO) database using R.  
 The main objective was to identify significantly dysregulated genes between case and control samples in a selected dataset.  
