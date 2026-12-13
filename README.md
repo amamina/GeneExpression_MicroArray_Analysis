@@ -2,13 +2,17 @@
 Differential gene expression analysis using R on GEO data to identify highly dysregulated genes between case and control samples.
 
 
-** Microarray Principle**:
+**Principle of Microarray**:
 
 
 DNA Microarray is a common laboratory tool for detecting gene expression or gene mutations in a high throughput manner. These slides are also known as “Gene Chips” or “DNA Chips”. Thousands of probes (a short specific artificially composed nucleic acid sequence) are immobilized on a microscope slides (silicon chips or nylon membrane) with thousands of tiny spots. Each probe represents a gene. The principle of DNA microarrays lies on the hybridization between the complementary nucleic acid strands of probe and target DNA. 
 
-For this, Complementary nucleic acid sequences between the fluorescently labelled sample and the probe attached on the chip get hybridized via hydrogen bonds. The non-specific bonding sequences are washed out during the washing step of the process.  Fluorescently labeled target sequences that bind to a probe sequence generate a signal. The signal depends on the hybridization conditions (i.e temperature, washing after hybridization) etc while the total strength of the signal, depends upon the amount of target sample present. Using this technology the presence of one genomic or cDNA sequence in 1,00,000 or more sequences can be screened in a single hybridization.
+Complementary nucleic acid sequences between the fluorescently labelled sample and the probe attached on the chip get hybridized via hydrogen bonds. The non-specific bonding sequences are washed out during the washing step of the process.  Fluorescently labeled target sequences that bind to a probe sequence generate a signal. The signal depends on the hybridization conditions (i.e temperature, washing after hybridization) etc while the total strength of the signal, depends upon the amount of target sample present. Using this technology the presence of one genomic or cDNA sequence in 1,00,000 or more sequences can be screened in a single hybridization.
 
+
+<div align="center">
+  <img src="https://github.com/amamina/GeneExpression_MicroArray_Analysis/blob/main/docs/microarray.png" width="400">
+</div>
 
 This project reproduces and explores a differential gene expression analysis workflow provided in the Gene Expression Omnibus.
 This project involves the analysis of gene expression data retrieved from the NCBI Gene Expression Omnibus (GEO) database using R.  
